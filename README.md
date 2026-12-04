@@ -93,6 +93,8 @@ El notebook contiene los procedimientos de adquisición de datos, preparación, 
 
 La simulación de producción incluye la descarga del lote reservado, su procesamiento mediante la aplicación publicada y la incorporación de las predicciones al notebook.
 
+Las dependencias adicionales para reproducir el notebook se encuentran en el archivo `requirements_notebook.txt`. El entorno utilizado para el desarrollo es Google Colab.
+
 ## 8. Limitaciones
 
 Los datos corresponden a un único período histórico, por lo que el monitoreo realizado constituye una simulación de producción y no una evaluación temporal real.
